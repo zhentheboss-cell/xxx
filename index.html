@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="ms" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art of Keylevel — See The Unseen</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Sacred Geometry Editorial Header + Geometric Body + Technical Mono -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --gold: #d4af37;
+            --bg-void: #050505;
+        }
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background-color: var(--bg-void);
+            color: #ececec;
+            overflow-x: hidden;
+        }
+        .font-sacred {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        .font-mono-tech {
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .sacred-grid {
+            background-image:
+                radial-gradient(circle at 50% 25%, rgba(212, 175, 55, 0.06) 0%, transparent 55%),
+                linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+            background-size: 100% 100%, 64px 64px, 64px 64px;
+        }
+        .card-sacred {
+            background: linear-gradient(180deg, #0d0d0d 0%, #080808 100%);
+            border: 1px solid #1e1e1e;
+            position: relative;
+        }
+        .card-sacred::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.35), transparent);
+        }
+        .card-mastery {
+            background: linear-gradient(180deg, #12100a 0%, #090909 100%);
+            border: 1px solid #d4af37;
+            box-shadow: 0 0 50px -20px rgba(212, 175, 55, 0.32);
+        }
+        @keyframes slowSpin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .spin-sacred {
+            animation: slowSpin 90s linear infinite;
+            transform-origin: center;
+        }
+        .spin-sacred-reverse {
+            animation: slowSpin 120s linear infinite reverse;
+            transform-origin: center;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-[#d4af37] selection:text-black">
+
+    <!-- MINIMAL TOP BAR (TIADA MENU NAVIGASI) -->
+    <header class="w-full border-b border-[#151515] bg-[#050505]/90 backdrop-blur-md">
+        <div class="max-w-6xl mx-auto px-5 h-12 flex items-center justify-between">
+            <span class="font-mono-tech text-[10px] tracking-[0.25em] text-[#666666] uppercase">
+                &Phi; = 1.618 // TIME &times; PRICE
+            </span>
+            <span class="font-mono-tech text-[11px] uppercase tracking-[0.32em] text-[#d4af37]">
+                ART OF KEYLEVEL
+            </span>
+            <span class="font-mono-tech text-[10px] tracking-[0.25em] text-[#666666] uppercase hidden sm:inline">
+                CMP EXECUTION
+            </span>
+        </div>
+    </header>
+
+    <!-- 1. HERO + BAHAGIAN LOGO TENGAH -->
+    <section class="relative pt-14 pb-24 lg:pt-20 lg:pb-28 border-b border-[#161616] sacred-grid overflow-hidden">
+        <!-- Latar Belakang Sacred Geometry Rings -->
+        <svg viewBox="0 0 600 600" class="w-[540px] h-[540px] sm:w-[680px] sm:h-[680px] absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none opacity-25">
+            <circle cx="300" cy="300" r="260" fill="none" stroke="#d4af37" stroke-width="0.6" stroke-dasharray="4 6"/>
+            <circle cx="300" cy="300" r="195" fill="none" stroke="#ffffff" stroke-width="0.4"/>
+            <polygon points="300,40 525,430 75,430" fill="none" stroke="#d4af37" stroke-width="0.5" class="spin-sacred"/>
+            <polygon points="300,560 525,170 75,170" fill="none" stroke="#ffffff" stroke-width="0.4" class="spin-sacred-reverse"/>
+        </svg>
+
+        <div class="max-w-4xl mx-auto px-5 sm:px-8 text-center relative z-10">
+
+            <!-- LOGO TENGAH (logo-keylevel.png) -->
+            <div id="hero-logo-slot" class="flex flex-col items-center justify-center mb-10">
+                <img
+                    id="hero-logo-img"
+                    src="logo-keylevel.png"
+                    alt="Art of Keylevel Logo"
+                    class="w-56 sm:w-64 md:w-72 h-auto object-contain rounded-sm"
+                />
+            </div>
+
+            <p class="font-mono-tech text-[11px] uppercase tracking-[0.32em] text-[#d4af37] mb-3">
+                AXIOM I // PERCEPTION
+            </p>
+
+            <h1 class="font-sacred text-4xl sm:text-6xl lg:text-7xl font-semibold tracking-tight text-white leading-[1.08] mb-6">
+                The art of keylevel , <span class="italic text-[#d4af37]">See the unseen.</span>
+            </h1>
+
+            <p class="text-[#bdbdbd] text-base sm:text-lg max-w-2xl mx-auto leading-relaxed font-light mb-10">
+                Semua pandai tanda zone , tapi bukan semua orang pandai mencari level harga. Fokus pada current market price , Bukan pada harga lampau
+            </p>
+
+            <div>
+                <a href="#membership" class="inline-flex items-center gap-3 bg-[#d4af37] hover:bg-[#e5c150] text-black font-mono-tech text-xs sm:text-sm font-bold uppercase tracking-[0.22em] px-9 py-4 rounded-sm transition shadow-lg shadow-[#d4af37]/15">
+                    <span>Start Now</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. AXIOM II: CURRENT MARKET PRICE & TIMING -->
+    <section class="py-20 lg:py-28 border-b border-[#161616]">
+        <div class="max-w-5xl mx-auto px-5 sm:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <p class="font-mono-tech text-[11px] uppercase tracking-[0.32em] text-[#888888] mb-4">
+                    AXIOM II // VECTOR OF EXECUTION
+                </p>
+
+                <h2 class="font-sacred text-3xl sm:text-5xl font-semibold text-white leading-tight mb-6">
+                    <span class="text-[#d4af37]">CURRENT MARKET PRICE &amp; TIMING</span> adalah SEGALANYA.
+                </h2>
+
+                <p class="text-[#b5b5b5] text-base sm:text-lg leading-relaxed font-light">
+                    Keputusan berada di sebelah kanan , Rujukan berada di sebelah kiri. Ramai trader gagal sebab terlalu fokus kiri yang telah berlaku , Sedangkan setiap keputusan berada di sebelah KANAN
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="card-sacred p-7 sm:p-8 rounded-sm opacity-80">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="font-mono-tech text-xs uppercase tracking-widest text-[#777777]">&larr; SEBELAH KIRI (PAST DATA)</span>
+                        <span class="font-mono-tech text-xs text-[#666666]">t &lt; 0</span>
+                    </div>
+                    <h3 class="font-sacred text-2xl font-semibold text-[#a3a3a3] mb-2">Rujukan Sejarah</h3>
+                    <p class="text-sm text-[#888888] leading-relaxed">
+                        Zon lampau yang sudah selesai terbentuk. Kebanyakan trader terperangkap melukis puluhan kotak di sebelah kiri sehingga terlepas apa yang sedang berlaku di depan mata.
+                    </p>
+                </div>
+
+                <div class="card-mastery p-7 sm:p-8 rounded-sm">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="font-mono-tech text-xs uppercase tracking-widest text-[#d4af37]">SEBELAH KANAN (LIVE CMP) &rarr;</span>
+                        <span class="font-mono-tech text-xs text-[#d4af37]">t = 0</span>
+                    </div>
+                    <h3 class="font-sacred text-2xl font-semibold text-white mb-2">Titik Keputusan Sebenar</h3>
+                    <p class="text-sm text-[#d4d4d4] leading-relaxed">
+                        Ruang kosong di sebelah kanan harga semasa. Di sinilah <strong class="text-white">Current Market Price</strong> bertemu dengan <strong class="text-[#d4af37]">Timing</strong> untuk menghasilkan ketepatan eksekusi.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. TIME & LEVEL + JAM ANALOG LIVE + SIMULATOR KUARTER MASA -->
+    <section class="py-20 lg:py-28 border-b border-[#161616] sacred-grid">
+        <div class="max-w-4xl mx-auto px-5 sm:px-8 text-center">
+            <span class="font-mono-tech text-[11px] uppercase tracking-[0.32em] text-[#d4af37] block mb-2">
+                Time &amp; Level
+            </span>
+            <h2 class="font-sacred text-3xl sm:text-5xl font-semibold text-white mb-10">
+                Masa adalah segalanya
+            </h2>
+
+            <!-- JAM ANALOG LIVE -->
+            <div class="w-56 h-56 sm:w-64 sm:h-64 mx-auto mb-5 relative">
+                <svg viewBox="0 0 220 220" class="w-full h-full">
+                    <circle cx="110" cy="110" r="105" fill="none" stroke="rgba(212,175,55,0.25)" stroke-width="1" stroke-dasharray="2 4"/>
+                    <circle cx="110" cy="110" r="98" fill="#0c0c0c" stroke="#2c2c2c" stroke-width="2.5"/>
+                    <polygon points="110,24 184,153 36,153" fill="none" stroke="rgba(212,175,55,0.14)" stroke-width="1"/>
+                    <polygon points="110,196 184,67 36,67" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+                    <line x1="110" y1="16" x2="110" y2="33" stroke="#d4af37" stroke-width="4" stroke-linecap="round"/>
+                    <line x1="157" y1="29" x2="149" y2="42" stroke="#666666" stroke-width="2" stroke-linecap="round"/>
+                    <line x1="191" y1="63" x2="178" y2="71" stroke="#666666" stroke-width="2" stroke-linecap="round"/>
+                    <line x1="204" y1="110" x2="187" y2="110" stroke="#d4af37" stroke-width="4" stroke-linecap="round"/>
+                    <line x1="191" y1="157" x2="178" y2="149" stroke="#666666" stroke-width="2" stroke-linecap="round"/>
+                    <line x1="157" y1="191" x2="149" y2="178" stroke="#666666" stroke-width="2" stroke-linecap="round"/>
+                    <line x1="110" y1="204" x2="110" y2="187" stroke="#d4af37" stroke-width="4" stroke-linecap="round"/>
+                    <line x1="63" y1="191" x2="71" y2="178" stroke="#666666" stroke-width="2" stroke-linecap="round"/>
+                    <line x1="29" y1="157" x2="42" y2="149" stroke="#666666" stroke-width="2" stroke-linecap="round"/>
+                    <line x1="16" y1="110" x2="33" y2="110" stroke="#d4af37" stroke-width="4" stroke-linecap="round"/>
+                    <line x1="29" y1="63" x2="42" y2="71" stroke="#666666" stroke-width="2" stroke-linecap="round"/>
+                    <line x1="63" y1="29" x2="71" y2="42" stroke="#666666" stroke-width="2" stroke-linecap="round"/>
+
+                    <line id="hour-hand" x1="110" y1="110" x2="110" y2="60" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
+                    <line id="minute-hand" x1="110" y1="110" x2="110" y2="36" stroke="#e5e5e5" stroke-width="3" stroke-linecap="round"/>
+                    <line id="second-hand" x1="110" y1="124" x2="110" y2="28" stroke="#d4af37" stroke-width="1.6" stroke-linecap="round"/>
+                    <circle cx="110" cy="110" r="5.5" fill="#d4af37"/>
+                </svg>
+            </div>
+
+            <div class="inline-flex items-center gap-3 px-4 py-1.5 rounded-sm bg-[#0e0e0e] border border-[#222222] mb-8">
+                <span class="w-2 h-2 rounded-full bg-[#d4af37] animate-pulse"></span>
+                <span id="live-clock-text" class="font-mono-tech text-xs tracking-[0.22em] text-white">--:--:--</span>
+                <span id="quarter-badge" class="font-mono-tech text-[10px] uppercase tracking-wider text-[#d4af37] border-l border-[#2a2a2a] pl-3">
+                    SCANNING CYCLE
+                </span>
+            </div>
+
+            <p class="font-sacred text-2xl sm:text-3xl italic text-[#e5e5e5] max-w-3xl mx-auto leading-relaxed mb-10">
+                &ldquo;Pernah tak terfikir kenapa High Impact Data Release Tepat pada XX:30 ? XX:00 ? XX:15 ? Kenapa tiada NEWS yang di release pada XX:08 ? atau XX:10 ?&rdquo;
+            </p>
+
+            <div class="card-sacred max-w-2xl mx-auto p-6 sm:p-8 rounded-sm text-left">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+                    <span class="font-mono-tech text-[11px] uppercase tracking-widest text-[#d4af37]">
+                        UJI LOGIK MASA // INTERACTIVE MATRIX
+                    </span>
+                    <span class="font-mono-tech text-[10px] text-[#777777]">KLIK TETINGKAP MASA</span>
+                </div>
+
+                <div class="grid grid-cols-3 sm:grid-cols-6 gap-2 mb-5">
+                    <button onclick="checkTiming('XX:00', true)" class="timing-btn font-mono-tech text-xs py-2.5 border border-[#d4af37]/60 bg-[#14120c] text-[#d4af37] hover:bg-[#d4af37] hover:text-black transition rounded-sm">XX:00</button>
+                    <button onclick="checkTiming('XX:08', false)" class="timing-btn font-mono-tech text-xs py-2.5 border border-[#262626] bg-[#0a0a0a] text-[#888888] hover:border-white hover:text-white transition rounded-sm">XX:08</button>
+                    <button onclick="checkTiming('XX:10', false)" class="timing-btn font-mono-tech text-xs py-2.5 border border-[#262626] bg-[#0a0a0a] text-[#888888] hover:border-white hover:text-white transition rounded-sm">XX:10</button>
+                    <button onclick="checkTiming('XX:15', true)" class="timing-btn font-mono-tech text-xs py-2.5 border border-[#d4af37]/60 bg-[#14120c] text-[#d4af37] hover:bg-[#d4af37] hover:text-black transition rounded-sm">XX:15</button>
+                    <button onclick="checkTiming('XX:30', true)" class="timing-btn font-mono-tech text-xs py-2.5 border border-[#d4af37]/60 bg-[#14120c] text-[#d4af37] hover:bg-[#d4af37] hover:text-black transition rounded-sm">XX:30</button>
+                    <button onclick="checkTiming('XX:45', true)" class="timing-btn font-mono-tech text-xs py-2.5 border border-[#d4af37]/60 bg-[#14120c] text-[#d4af37] hover:bg-[#d4af37] hover:text-black transition rounded-sm">XX:45</button>
+                </div>
+
+                <div id="timing-output" class="p-4 bg-[#070707] border border-[#1d1d1d] rounded-sm">
+                    <p class="font-mono-tech text-xs text-[#d4af37] mb-1">[XX:00 / XX:15 / XX:30 / XX:45 — INSTITUTIONAL QUARTER OPEN]</p>
+                    <p class="text-xs sm:text-sm text-[#b8b8b8] leading-relaxed">
+                        Algoritma institusi menyelaraskan kecairan dan pembukaan lilin utama mengikut pecahan suku jam yang tepat—bukan pada minit rawak seperti XX:08 atau XX:10. Di dalam kelas, anda belajar cara memadankan <strong class="text-white">Timing</strong> ini dengan <strong class="text-white">Keylevel</strong>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. MEMBERSHIP (HARGA DISOROK — DM ADMIN UNTUK INFO) -->
+    <section id="membership" class="py-20 lg:py-28 border-b border-[#161616]">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="font-mono-tech text-[11px] uppercase tracking-[0.32em] text-[#d4af37]">
+                    ARCHITECTURAL ACCESS
+                </span>
+                <h2 class="font-sacred text-4xl sm:text-5xl font-semibold text-white mt-2 mb-3">
+                    Membership
+                </h2>
+                <p class="text-[#999999] text-sm sm:text-base font-light">
+                    Maklumat yuran, tawaran akses semasa &amp; kekosongan slot diberikan secara terus melalui DM admin.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-7 items-stretch">
+
+                <!-- FOUNDATION -->
+                <div class="card-sacred rounded-sm p-7 sm:p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="font-mono-tech text-[11px] uppercase tracking-widest text-[#888888]">01 // ENTRY</span>
+                            <span class="font-mono-tech text-[10px] text-[#d4af37] border border-[#2c2615] px-2 py-0.5">DM FOR RATE</span>
+                        </div>
+                        <h3 class="font-sacred text-3xl font-semibold text-white mb-6">Foundation</h3>
+
+                        <ul class="space-y-3.5 text-sm text-[#cccccc] mb-8">
+                            <li class="flex items-start gap-3">
+                                <span class="text-[#d4af37] font-mono-tech">&loz;</span>
+                                <span>Access Support Basic to Advance</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-[#d4af37] font-mono-tech">&loz;</span>
+                                <span>Webinar Access</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-[#d4af37] font-mono-tech">&loz;</span>
+                                <span>Support Group</span>
+                            </li>
+                        </ul>
+
+                        <div class="py-4 border-t border-[#1e1e1e] mb-6">
+                            <p class="font-mono-tech text-xs uppercase tracking-widest text-[#d4af37]">
+                                Harga &amp; info akses — DM Admin
+                            </p>
+                        </div>
+                    </div>
+
+                    <button onclick="bukaTelegram('Foundation')" class="w-full py-3.5 px-4 bg-white hover:bg-neutral-200 text-black font-mono-tech text-xs font-bold uppercase tracking-[0.2em] rounded-sm transition">
+                        Secure Your Slot Now !
+                    </button>
+                </div>
+
+                <!-- MASTERY -->
+                <div class="card-mastery rounded-sm p-7 sm:p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="font-mono-tech text-[11px] uppercase tracking-widest text-[#d4af37]">02 // CORE SYSTEM</span>
+                            <span class="font-mono-tech text-[10px] bg-[#d4af37] text-black font-bold px-2 py-0.5">1-TO-1 LIVE</span>
+                        </div>
+                        <h3 class="font-sacred text-3xl font-semibold text-white mb-6">Mastery</h3>
+
+                        <ul class="space-y-3.5 text-sm text-white mb-8">
+                            <li class="flex items-start gap-3">
+                                <span class="text-[#d4af37] font-mono-tech">&loz;</span>
+                                <span>Mentorship</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-[#d4af37] font-mono-tech">&loz;</span>
+                                <span>Private Mentorship Class</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-[#d4af37] font-mono-tech">&loz;</span>
+                                <span>Live class 1 to 1 by Request</span>
+                            </li>
+                        </ul>
+
+                        <div class="py-4 border-t border-[#2a2414] mb-6">
+                            <p class="font-mono-tech text-xs uppercase tracking-widest text-[#d4af37]">
+                                Harga &amp; jadual sesi — DM Admin
+                            </p>
+                        </div>
+                    </div>
+
+                    <button onclick="bukaTelegram('Mastery')" class="w-full py-3.5 px-4 bg-[#d4af37] hover:bg-[#e5c150] text-black font-mono-tech text-xs font-bold uppercase tracking-[0.2em] rounded-sm transition">
+                        Secure Your Slot Now !
+                    </button>
+                </div>
+
+                <!-- LIFETIME -->
+                <div class="card-sacred rounded-sm p-7 sm:p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="font-mono-tech text-[11px] uppercase tracking-widest text-[#888888]">03 // COMPLETE</span>
+                            <span class="font-mono-tech text-[10px] text-[#a3a3a3] border border-[#262626] px-2 py-0.5">DM FOR RATE</span>
+                        </div>
+                        <h3 class="font-sacred text-3xl font-semibold text-white mb-6">Lifetime</h3>
+
+                        <ul class="space-y-3.5 text-sm text-[#cccccc] mb-8">
+                            <li class="flex items-start gap-3">
+                                <span class="text-[#d4af37] font-mono-tech">&loz;</span>
+                                <span>Personal Coaching</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-[#d4af37] font-mono-tech">&loz;</span>
+                                <span>All you need to know about time &amp; keylevel</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-[#d4af37] font-mono-tech">&loz;</span>
+                                <span>Lifetime Access</span>
+                            </li>
+                        </ul>
+
+                        <div class="py-4 border-t border-[#1e1e1e] mb-6">
+                            <p class="font-mono-tech text-xs uppercase tracking-widest text-[#d4af37]">
+                                Harga &amp; slot coaching — DM Admin
+                            </p>
+                        </div>
+                    </div>
+
+                    <button onclick="bukaTelegram('Lifetime')" class="w-full py-3.5 px-4 bg-white hover:bg-neutral-200 text-black font-mono-tech text-xs font-bold uppercase tracking-[0.2em] rounded-sm transition">
+                        Secure Your Slot Now !
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. GOT ANY QUESTION -->
+    <section class="py-20 lg:py-24">
+        <div class="max-w-3xl mx-auto px-5 sm:px-8 text-center">
+            <div class="card-sacred rounded-sm p-9 sm:p-14">
+                <p class="font-mono-tech text-[11px] uppercase tracking-[0.3em] text-[#d4af37] mb-3">
+                    DIRECT CHANNEL
+                </p>
+                <h2 class="font-sacred text-3xl sm:text-5xl font-semibold text-white mb-4">
+                    Got any question ?
+                </h2>
+                <p class="text-sm text-[#999999] max-w-md mx-auto mb-7">
+                    Untuk semakan harga terkini, pakej akses, atau pertanyaan silibus, terus DM admin di Telegram.
+                </p>
+                <a href="https://t.me/aenanashi" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 bg-white hover:bg-neutral-200 text-black font-mono-tech text-xs sm:text-sm font-bold uppercase tracking-[0.2em] px-8 py-4 rounded-sm transition">
+                    <i class="fa-brands fa-telegram text-lg"></i>
+                    <span>Telegram @aenanashi</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-[#141414] py-8 text-center">
+        <p class="font-mono-tech text-[11px] uppercase tracking-[0.25em] text-[#666666]">
+            ART OF KEYLEVEL &bull; TRADE WITH TIME &bull; EXECUTE WITH KEYLEVEL
+        </p>
+    </footer>
+
+    <script>
+        // 0. NAMA FAIL LOGO
+        const LOGO_SRC = "logo-keylevel.png";
+
+        (function applyHeroLogo() {
+            const imgEl = document.getElementById("hero-logo-img");
+            const slotEl = document.getElementById("hero-logo-slot");
+            if (!imgEl || !slotEl) return;
+
+            if (LOGO_SRC && LOGO_SRC.trim() !== "") {
+                imgEl.src = LOGO_SRC.trim();
+                imgEl.classList.remove("hidden");
+            } else {
+                slotEl.style.display = "none";
+            }
+        })();
+
+        // 1. JAM ANALOG LIVE
+        function updateLiveClock() {
+            const now = new Date();
+            const seconds = now.getSeconds();
+            const minsInt = now.getMinutes();
+            const minutes = minsInt + seconds / 60;
+            const hours = (now.getHours() % 12) + minutes / 60;
+
+            const secDeg = seconds * 6;
+            const minDeg = minutes * 6;
+            const hourDeg = hours * 30;
+
+            const hourEl = document.getElementById("hour-hand");
+            const minEl = document.getElementById("minute-hand");
+            const secEl = document.getElementById("second-hand");
+            const textEl = document.getElementById("live-clock-text");
+            const badgeEl = document.getElementById("quarter-badge");
+
+            if (hourEl) hourEl.setAttribute("transform", `rotate(${hourDeg} 110 110)`);
+            if (minEl) minEl.setAttribute("transform", `rotate(${minDeg} 110 110)`);
+            if (secEl) secEl.setAttribute("transform", `rotate(${secDeg} 110 110)`);
+
+            if (textEl) {
+                const hh = String(now.getHours()).padStart(2, "0");
+                const mm = String(minsInt).padStart(2, "0");
+                const ss = String(seconds).padStart(2, "0");
+                textEl.textContent = `${hh}:${mm}:${ss}`;
+            }
+
+            if (badgeEl) {
+                const isQuarter = [0, 15, 30, 45].includes(minsInt);
+                badgeEl.textContent = isQuarter ? "QUARTER OPEN ACTIVE" : "WAITING NEXT QUARTER";
+                badgeEl.style.color = isQuarter ? "#4ade80" : "#d4af37";
+            }
+        }
+
+        updateLiveClock();
+        setInterval(updateLiveClock, 1000);
+
+        // 2. INTERACTIVE TIMING MATRIX
+        function checkTiming(label, isValid) {
+            const output = document.getElementById("timing-output");
+            if (isValid) {
+                output.innerHTML = `
+                    <p class="font-mono-tech text-xs text-[#d4af37] mb-1">[${label} — VALID INSTITUTIONAL TIME WINDOW]</p>
+                    <p class="text-xs sm:text-sm text-[#e5e5e5] leading-relaxed">
+                        Tepat pada <strong>${label}</strong>, kitaran lilin 15-minit / sesi utama bermula dan data berimpak tinggi dijadualkan. Apabila harga menyentuh Keylevel pada tetingkap ini, kebarangkalian reaksi jauh lebih bersih.
+                    </p>
+                `;
+            } else {
+                output.innerHTML = `
+                    <p class="font-mono-tech text-xs text-[#f87171] mb-1">[${label} — RANDOM RETAIL NOISE]</p>
+                    <p class="text-xs sm:text-sm text-[#a3a3a3] leading-relaxed">
+                        Tiada pelepasan data institusi atau pembukaan kitaran utama pada <strong>${label}</strong>. Masuk pasaran pada minit rawak tanpa menunggu struktur masa menyebabkan trader mudah terkena perangkap (false breakout).
+                    </p>
+                `;
+            }
+        }
+
+        // 3. REDIRECT KE TELEGRAM t.me/aenanashi UNTUK TANYA HARGA & SLOT
+        function bukaTelegram(pakej) {
+            const mesej = `Salam admin, saya nak tanya harga & info lanjut untuk pakej ${pakej} (Art of Keylevel).`;
+            const url = `https://t.me/aenanashi?text=${encodeURIComponent(mesej)}`;
+            window.open(url, "_blank", "noopener,noreferrer");
+        }
+    </script>
+
+</body>
+</html>
